@@ -3,7 +3,7 @@
   "id": "autohitcrystal",
   "version": "${version}",
   "name": "Auto Hit Crystal",
-  "description": "I help you D-Tap your enemies.",
+  "description": "Two crystal PvP helpers for Fabric. Use Auto Hit Crystal and Auto Crystal together or turn either one off.",
   "authors": ["Cxebby"],
   "contact": {
     "sources": "https://github.com/cxebbxd-blip/Auto-crystal"

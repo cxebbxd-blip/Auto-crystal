@@ -1,14 +1,15 @@
 # Auto Hit Crystal
 
-I help you D-Tap your enemies.
+A Fabric mod I made for crystal PvP. You can use either part on its own or run both together.
 
-Created by **Cxebby**. [GitHub repository](https://github.com/cxebbxd-blip/Auto-crystal)
+- **Auto Hit Crystal** switches to obsidian, places a base and swaps to end crystals.
+- **Auto Crystal** places and breaks crystals while you hold Use.
 
-A client-side Fabric mod for Minecraft Java Edition 1.21.11 and 26.3. **Auto Hit Crystal** selects obsidian, places a base and switches to end crystals. **Auto Crystal** places and breaks crystals while you hold Use. You can enable either module on its own.
+[Download the latest release](https://github.com/cxebbxd-blip/Auto-crystal/releases/latest) · [Settings checklist](docs/manual-testing.md)
 
 ## Installation
 
-Choose the JAR for your Minecraft instance from the [latest release](https://github.com/cxebbxd-blip/Auto-crystal/releases/latest).
+Pick the JAR that matches your Minecraft version.
 
 | Minecraft | Java | Release JAR | Optional Mod Menu |
 | --- | --- | --- | --- |
